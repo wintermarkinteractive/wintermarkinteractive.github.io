@@ -225,7 +225,6 @@ td.reg{color:#5d6680}
     <ul class="chan">
       <li><a href="https://github.com/wintermarkinteractive">GitHub</a><span>8 open-source plugins</span></li>
       <li><a href="https://www.youtube.com/@WintermarkInteractive">YouTube</a><span>@WintermarkInteractive</span></li>
-      <li><a href="https://hangar.papermc.io/WintermarkDev/WintermarkOnboarding">Hangar</a><span>WintermarkDev</span></li>
       <li><b>Discord</b><span>Storefront opening soon</span></li>
     </ul>
   </div>
@@ -295,6 +294,7 @@ const rows=[
 document.getElementById('rows').innerHTML=rows.map(r=>`<tr><td><b>${r[0]}</b><small>${r[1]}</small></td><td class="n" data-l="Launch"><strong>${r[2]}</strong></td><td class="n reg" data-l="Regular">${r[3]}</td><td class="n" data-l="Delivery">${r[4]}</td></tr>`).join('');
 
 const c=document.getElementById('copy');
+document.querySelectorAll('a[href^="http"],a[href^="mailto:"]').forEach(a=>{a.target='_blank';a.rel='noopener noreferrer'});
 c.addEventListener('click',async()=>{try{await navigator.clipboard.writeText('wintermarkinteractive@gmail.com');c.textContent='Copied'}catch(e){c.textContent='Select and copy above'}setTimeout(()=>c.textContent='Copy address',2500)});
 }
 </script>
